@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>快速搜索</title>
+  <style>
+    body {
+      width: 350px;
+      height: 400px;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+      margin: 0;
+    }
+    #searchBox {
+      width: 100%;
+      padding: 10px;
+      box-sizing: border-box;
+      border: none;
+      border-bottom: 1px solid #ccc;
+      font-size: 1.1em;
+    }
+    #searchBox:focus {
+      outline: none;
+      border-bottom: 2px solid #007bff;
+    }
+    #resultsList {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      flex-grow: 1;
+      overflow-y: auto;
+    }
+    #resultsList li {
+      padding: 10px 12px;
+      cursor: pointer;
+      border-bottom: 1px solid #eee;
+    }
+    #resultsList li:hover,
+    #resultsList li.selected {
+      background-color: #007bff;
+      color: white;
+    }
+    #resultsList li.empty {
+      padding: 20px;
+      text-align: center;
+      color: #777;
+    }
+    #footer {
+      border-top: 1px solid #eee;
+      padding: 8px;
+      text-align: right;
+    }
+    #footer a {
+      color: #007bff;
+      text-decoration: none;
+      font-size: 0.8em;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <input type="text" id="searchBox" placeholder="搜索...">
+  
+  <ul id="resultsList">
+    </ul>
+
+  <div id="footer">
+    <a id="manageLink">⚙️ 管理列表</a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

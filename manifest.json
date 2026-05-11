@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "右键插入自定义文本 Plus",
+  "version": "4.0",
+  "description": "在网页右键菜单中插入自定义短语，可自行添加和管理。",
+  "permissions": ["contextMenus", "storage", "scripting", "activeTab", "downloads"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "快速搜索短语"
+  },
+  "options_page": "options.html",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
